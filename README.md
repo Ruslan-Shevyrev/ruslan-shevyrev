@@ -5,7 +5,7 @@
 - :book: I’m interested in programming, technologies, science fiction, board games.
 - :eyes: I’am looking for cooperation in companies with interesting remote projects or with the possibility of relocation
 
-<p align="center">
-  <a href="https://github.com/Ruslan-Shevyrev"><img src="./logo/ruslan-shevyrev-logo-signature.svg" width="500" alt="Ruslan Shevyrev on GitHub"></a>
-</p>
+## Author
+
+<a href="https://github.com/Ruslan-Shevyrev"><img src="./logo/ruslan-shevyrev-logo-signature.svg" width="500" alt="Ruslan Shevyrev on GitHub"></a>
 
