@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">Ruslan Shevyrev — RS</title>
+  <circle cx="128" cy="128" r="124" fill="#101922"/>
+  <g transform="translate(128 128) scale(1.33) translate(-112.5 -92)" fill="none" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M54 70 L32 92 L54 114 M171 70 L193 92 L171 114" stroke="#66e3bd"/>
+    <g stroke="#f3f8fc">
+      <path d="M72 118 L72 65 L89 65 C110 65 110 94 89 94 L72 94 M85 94 L109 118"/>
+      <path d="M151 70 C140 61 120 64 120 78 C120 95 153 89 153 106 C153 120 132 123 120 114"/>
+    </g>
+  </g>
+</svg>
