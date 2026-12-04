@@ -6,4 +6,3 @@
 - :eyes: I’am looking for cooperation in companies with interesting remote projects or with the possibility of relocation
 
 <a href="https://github.com/Ruslan-Shevyrev"><img src="./logo/ruslan-shevyrev-logo-signature-transparent.svg" width="260" alt="Ruslan Shevyrev on GitHub"></a>
-
