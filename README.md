@@ -7,5 +7,5 @@
 
 ## Author
 
-<a href="https://github.com/Ruslan-Shevyrev"><img src="./logo/ruslan-shevyrev-logo-signature.svg" width="500" alt="Ruslan Shevyrev on GitHub"></a>
+<a href="https://github.com/Ruslan-Shevyrev"><img src="./logo/ruslan-shevyrev-logo-signature.svg" width="260" alt="Ruslan Shevyrev on GitHub"></a>
 
